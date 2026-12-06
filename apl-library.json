@@ -1,0 +1,20 @@
+{
+  "name": "dicomweb_client",
+  "package": "dicomweb-client",
+  "version": "1.0.0",
+  "title": "مكتبة dicomweb_client — مكتبة dicomweb_client للغة APL للغة APL",
+  "description": "مكتبة dicomweb_client للغة APL. كلمات عربية للغة APL تلف حزمة dicomweb_client.",
+  "entry": "dicomweb_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dicomweb-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dicomweb_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dicomweb_client"
+}
